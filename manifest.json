@@ -1,9 +1,9 @@
 {
-  "version": "1.7.20",
-  "archive": "vkard-bat-studio-1.7.20.tar.gz",
-  "sha256": "4e584213f95439ef85beef09410353117501bcf05245a0f1edc169c90002dd2b",
+  "version": "1.7.21",
+  "archive": "vkard-bat-studio-1.7.21.tar.gz",
+  "sha256": "07ae34fb66a0710d8d951893f26abafd6b5b42e47639082bbb88a14b8c324e84",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Square :\n- Nouveau modèle livré : DESK-STARS (desk 70,5 × 155,5 mm), en plus de SQUARE-STARS.\n- Choix « Modèle : Square | Desk » en haut de l'étape 1. Le dernier choix est repris à la prochaine ouverture de l'onglet.\n- Les fichiers suivent le modèle choisi (DESK-STARS-01.pdf…). « Changer » et le glisser-déposer ouvrent toujours un autre fichier.",
-  "publishedAt": "2026-12-01T13:41:51.521Z"
+  "notes": "- L'onglet « Square » s'appelle maintenant « Avis Google » (il remplit les modèles Square et Desk).",
+  "publishedAt": "2026-12-01T13:48:22.140Z"
 }
