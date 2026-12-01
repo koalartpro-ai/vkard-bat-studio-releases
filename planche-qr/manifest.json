@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "archive": "planche-qr-1.2.1.tar.gz",
+  "version": "1.2.2",
+  "archive": "planche-qr-1.2.2.tar.gz",
   "minShell": 1,
-  "sha256": "f1f906ad77f9e0e6d8aad67b661f7a9aee3b23c13c59eaee06d5c32f225b2769",
-  "notes": "- Sécurité : les PDF clients ne peuvent plus exécuter de code dans l'application (faille pdf.js CVE-2024-4367 neutralisée, exécution de code interdite dans la page).\n- Sécurité : lecture des fichiers Excel avec SheetJS 0.20.3 (failles de la 0.18.5 corrigées).\n- Enregistrement en dossier : chemins contrôlés, et un dossier existant n'est plus complété (création de « NOM (2) »).\n- Un fichier lâché hors des zones de dépôt ne remplace plus l'application ; seuls les liens https / e-mail s'ouvrent.\n- Une mise à jour saine n'est plus écartée à tort après un téléchargement ou une navigation annulée.\n",
-  "publishedAt": "2026-11-26T12:29:30.876Z"
+  "sha256": "8fe1e58b3a76256e061beb21d81fd720a3c9351ce90f0fa341a53c4581527462",
+  "notes": "Interface simplifiée :\n- Une fois la carte et le fichier de données ouverts, chaque étape se replie en une ligne (nom du fichier + « Changer »).\n- « Textes et QR » (ex-« Ajuster ») : les réglages d'un élément n'apparaissent que quand on le clique, sur la carte ou dans la liste. Les réglages avancés sont sous « Plus de réglages ».\n- Un seul bouton « Générer la planche », en haut. Le bandeau « Mode démonstration » est retiré.\n- Aperçu de la carte : repères de coupe affichés avec la case « Repères de coupe ».\n- Planche : cotes masquées par défaut (case « Cotes »), légende repliée. Nom des fichiers replié sur une ligne.\n",
+  "publishedAt": "2026-12-01T10:05:16.525Z"
 }
