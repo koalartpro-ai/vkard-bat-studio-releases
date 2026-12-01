@@ -1,9 +1,9 @@
 {
-  "version": "1.7.13",
-  "archive": "vkard-bat-studio-1.7.13.tar.gz",
-  "sha256": "8373f2c5774c94f383acbe33352548d2228aa1bfacef32050ca52c9482bc2bbd",
+  "version": "1.7.14",
+  "archive": "vkard-bat-studio-1.7.14.tar.gz",
+  "sha256": "ab58696ad9d9ec8f739980c68f944573627e460c80cb446649f1a6425036894e",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Espace disque :\n- Nouveau : « Restaurer » une archive. Le dossier revient dans « Dossiers » avec ses versions, ses exports et ses fichiers originaux ; l'archive est conservée.\n- « Fichiers orphelins » précise qu'il ne supprime que les copies internes de l'application, jamais vos fichiers sur l'ordinateur.",
-  "publishedAt": "2026-11-26T13:17:13.409Z"
+  "notes": "Visuels :\n- Nouveau format « Logo carré » 500 × 500 px (PNG), avec option fond transparent. « Tout exporter » produit maintenant 4 fichiers.\n- Pour ce format, choix « Logo complet », « Symbole seul » ou « Zone manuelle ». Le symbole est détecté automatiquement (bloc séparé du nom par un espace vide) et marqué ★ ; on peut cliquer un autre bloc. « Zone manuelle » : tracer un rectangle autour du symbole, il est resserré automatiquement.\n- Les logos EPS (et les fichiers AI anciens) sont acceptés ; ils nécessitent Ghostscript, comme pour les BAT.",
+  "publishedAt": "2026-12-01T09:23:38.484Z"
 }
