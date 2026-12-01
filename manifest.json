@@ -1,9 +1,9 @@
 {
-  "version": "1.7.18",
-  "archive": "vkard-bat-studio-1.7.18.tar.gz",
-  "sha256": "67501c14fd9f97ce4cc4b77564d01c6fcfc69d2a42440ba3739adb42d3a46324",
+  "version": "1.7.19",
+  "archive": "vkard-bat-studio-1.7.19.tar.gz",
+  "sha256": "d153d3c5c29894ae14dfb4fa7c3ca4761b3a35f45a16d36b53784aa9ddfd5262",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Square :\n- Le modèle SQUARE-STARS (80 × 80 mm) est chargé automatiquement à l'ouverture de l'onglet : il suffit de coller les liens et de générer.\n- « Changer » ouvre un autre fichier ; « Par défaut » revient à SQUARE-STARS.",
-  "publishedAt": "2026-12-01T11:57:41.484Z"
+  "notes": "Glisser-déposer rétabli :\n- Square : un fichier peut être lâché n'importe où dans la page, même quand le modèle SQUARE-STARS est chargé. Un PDF / AI remplace le modèle ; un .txt / .csv remplit la liste de liens.\n- Planches : chaque étape accepte un fichier, même repliée. Lâché ailleurs dans la page, le fichier va à la bonne étape (PDF / AI → carte, Excel / CSV → données).",
+  "publishedAt": "2026-12-01T12:12:03.920Z"
 }
