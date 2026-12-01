@@ -1,9 +1,9 @@
 {
-  "version": "1.7.15",
-  "archive": "vkard-bat-studio-1.7.15.tar.gz",
-  "sha256": "590b468a351416ae45c13e912466c3473600983bd834a13a125e1cfbe7dd9275",
+  "version": "1.7.16",
+  "archive": "vkard-bat-studio-1.7.16.tar.gz",
+  "sha256": "7df2f1cf42b791c2d9a44953d8c0d36f7e871ef5505851afd0e11bc8007548c2",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Planches : interface simplifiée\n- Une fois la carte et le fichier de données ouverts, chaque étape se replie en une ligne (nom du fichier + « Changer »).\n- « Textes et QR » (ex-« Ajuster ») : les réglages d'un élément n'apparaissent que quand on le clique, sur la carte ou dans la liste. Les réglages avancés sont sous « Plus de réglages ».\n- Un seul bouton « Générer la planche », en haut. Le bandeau « Mode démonstration » est retiré.\n- Aperçu de la carte : repères de coupe affichés avec la case « Repères de coupe ».\n- Planche : cotes masquées par défaut (case « Cotes »), légende repliée. Nom des fichiers replié sur une ligne.",
-  "publishedAt": "2026-12-01T09:59:58.671Z"
+  "notes": "Nouvel onglet « Square » :\n- Remplit un PDF (support Square, plaque…) avec un QR différent pour chaque lien.\n- Ouvrir le PDF (ou AI compatible PDF) : le QR vectoriel est repéré automatiquement. Coller les liens, un par ligne : les doublons sont signalés, et l'aperçu montre la page remplie pour chaque lien.\n- Générer : un PDF par lien (NOM-01.pdf, NOM-02.pdf… dans un dossier) ou un seul PDF avec une page par lien. L'ancien QR est retiré du fichier ; le nouveau est vectoriel, à la même place, de la même taille et de la même couleur.",
+  "publishedAt": "2026-12-01T11:07:29.970Z"
 }
