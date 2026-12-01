@@ -1,9 +1,9 @@
 {
-  "version": "1.7.14",
-  "archive": "vkard-bat-studio-1.7.14.tar.gz",
-  "sha256": "ab58696ad9d9ec8f739980c68f944573627e460c80cb446649f1a6425036894e",
+  "version": "1.7.15",
+  "archive": "vkard-bat-studio-1.7.15.tar.gz",
+  "sha256": "590b468a351416ae45c13e912466c3473600983bd834a13a125e1cfbe7dd9275",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Visuels :\n- Nouveau format « Logo carré » 500 × 500 px (PNG), avec option fond transparent. « Tout exporter » produit maintenant 4 fichiers.\n- Pour ce format, choix « Logo complet », « Symbole seul » ou « Zone manuelle ». Le symbole est détecté automatiquement (bloc séparé du nom par un espace vide) et marqué ★ ; on peut cliquer un autre bloc. « Zone manuelle » : tracer un rectangle autour du symbole, il est resserré automatiquement.\n- Les logos EPS (et les fichiers AI anciens) sont acceptés ; ils nécessitent Ghostscript, comme pour les BAT.",
-  "publishedAt": "2026-12-01T09:23:38.484Z"
+  "notes": "Planches : interface simplifiée\n- Une fois la carte et le fichier de données ouverts, chaque étape se replie en une ligne (nom du fichier + « Changer »).\n- « Textes et QR » (ex-« Ajuster ») : les réglages d'un élément n'apparaissent que quand on le clique, sur la carte ou dans la liste. Les réglages avancés sont sous « Plus de réglages ».\n- Un seul bouton « Générer la planche », en haut. Le bandeau « Mode démonstration » est retiré.\n- Aperçu de la carte : repères de coupe affichés avec la case « Repères de coupe ».\n- Planche : cotes masquées par défaut (case « Cotes »), légende repliée. Nom des fichiers replié sur une ligne.",
+  "publishedAt": "2026-12-01T09:59:58.671Z"
 }
