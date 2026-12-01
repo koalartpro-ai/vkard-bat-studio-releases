@@ -1,9 +1,9 @@
 {
-  "version": "1.7.17",
-  "archive": "vkard-bat-studio-1.7.17.tar.gz",
-  "sha256": "a84a1406342c1adaa94feb6b7b037b410953899d40f9caa7b947348ae75b6ed4",
+  "version": "1.7.18",
+  "archive": "vkard-bat-studio-1.7.18.tar.gz",
+  "sha256": "67501c14fd9f97ce4cc4b77564d01c6fcfc69d2a42440ba3739adb42d3a46324",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "Square :\n- Les QR en image (PNG, JPEG… collés dans Illustrator) sont maintenant reconnus, en plus des QR vectoriels.\n- L'image du QR est retirée du fichier et remplacée par un QR vectoriel, à la même place et à la même taille. Un QR noir devient noir 100 %, un QR de couleur garde sa couleur.\n- Si l'image avait une marge blanche posée sur un fond coloré, cette marge est conservée.",
-  "publishedAt": "2026-12-01T11:26:45.764Z"
+  "notes": "Square :\n- Le modèle SQUARE-STARS (80 × 80 mm) est chargé automatiquement à l'ouverture de l'onglet : il suffit de coller les liens et de générer.\n- « Changer » ouvre un autre fichier ; « Par défaut » revient à SQUARE-STARS.",
+  "publishedAt": "2026-12-01T11:57:41.484Z"
 }
