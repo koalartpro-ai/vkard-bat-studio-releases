@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
-  "archive": "planche-qr-1.2.4.tar.gz",
+  "version": "1.2.5",
+  "archive": "planche-qr-1.2.5.tar.gz",
   "minShell": 1,
-  "sha256": "ed20a89f1fbcdad21ee28ba73d0deb571077da46f9c1d7031428d4161b8510b1",
-  "notes": "Planches : nouvelle sortie « Une carte par fichier » (Fichier › modifier › Sortie) : chaque carte est générée seule, à sa taille finie, nommée avec le prénom et le nom, et toutes sont rangées dans un dossier.\n",
-  "publishedAt": "2026-12-02T14:10:42.728Z"
+  "sha256": "e17c862b14aba55cfaa2fb545bfbe47d7fbb80e34387acad3f96ad4531631463",
+  "notes": "Planches : bouton « Carte par carte » en haut, à côté de « Générer la planche » : chaque carte est générée seule, à sa taille finie, dans un dossier.\n",
+  "publishedAt": "2026-12-02T14:29:47.058Z"
 }
