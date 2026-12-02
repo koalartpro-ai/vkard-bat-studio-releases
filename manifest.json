@@ -1,9 +1,9 @@
 {
-  "version": "1.7.21",
-  "archive": "vkard-bat-studio-1.7.21.tar.gz",
-  "sha256": "07ae34fb66a0710d8d951893f26abafd6b5b42e47639082bbb88a14b8c324e84",
+  "version": "1.7.22",
+  "archive": "vkard-bat-studio-1.7.22.tar.gz",
+  "sha256": "416d8a3ced875f82c875d50c6148693ff0f6a977102aa2afc42ed5de41b69b33",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- L'onglet « Square » s'appelle maintenant « Avis Google » (il remplit les modèles Square et Desk).",
-  "publishedAt": "2026-12-01T13:48:22.140Z"
+  "notes": "- Nouvel onglet « Outils PDF » : fusionner, organiser les pages (ordre, rotation, suppression, extraction), diviser, compresser, images en PDF, PDF en images, numéros de page et filigrane. Tout se fait sur le poste.",
+  "publishedAt": "2026-12-02T10:33:57.071Z"
 }
