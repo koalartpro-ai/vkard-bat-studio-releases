@@ -1,9 +1,9 @@
 {
-  "version": "1.7.23",
-  "archive": "vkard-bat-studio-1.7.23.tar.gz",
-  "sha256": "956e7d6767816a04a9cfb8bf37df449b1ecc6b91e2299a9a1094c3bbaa04555e",
+  "version": "1.7.24",
+  "archive": "vkard-bat-studio-1.7.24.tar.gz",
+  "sha256": "641821ec162360224bc4d6713c72789223b7de7a3ede47e1e232a41d92b05ef7",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- Planches : nouvelle sortie « Une carte par fichier » (Fichier › modifier › Sortie) : chaque carte est générée seule, à sa taille finie, nommée avec le prénom et le nom, et toutes sont rangées dans un dossier.",
-  "publishedAt": "2026-12-02T14:09:49.985Z"
+  "notes": "- Planches : bouton « Carte par carte » en haut, à côté de « Générer la planche » : chaque carte est générée seule, à sa taille finie, dans un dossier.",
+  "publishedAt": "2026-12-02T14:29:29.661Z"
 }
