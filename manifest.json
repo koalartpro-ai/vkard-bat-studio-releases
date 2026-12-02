@@ -1,9 +1,9 @@
 {
-  "version": "1.7.22",
-  "archive": "vkard-bat-studio-1.7.22.tar.gz",
-  "sha256": "416d8a3ced875f82c875d50c6148693ff0f6a977102aa2afc42ed5de41b69b33",
+  "version": "1.7.23",
+  "archive": "vkard-bat-studio-1.7.23.tar.gz",
+  "sha256": "956e7d6767816a04a9cfb8bf37df449b1ecc6b91e2299a9a1094c3bbaa04555e",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- Nouvel onglet « Outils PDF » : fusionner, organiser les pages (ordre, rotation, suppression, extraction), diviser, compresser, images en PDF, PDF en images, numéros de page et filigrane. Tout se fait sur le poste.",
-  "publishedAt": "2026-12-02T10:33:57.071Z"
+  "notes": "- Planches : nouvelle sortie « Une carte par fichier » (Fichier › modifier › Sortie) : chaque carte est générée seule, à sa taille finie, nommée avec le prénom et le nom, et toutes sont rangées dans un dossier.",
+  "publishedAt": "2026-12-02T14:09:49.985Z"
 }
