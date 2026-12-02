@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "archive": "planche-qr-1.2.3.tar.gz",
+  "version": "1.2.4",
+  "archive": "planche-qr-1.2.4.tar.gz",
   "minShell": 1,
-  "sha256": "472ec1650767d1c318b7f4259ad0f64f1fec06803e24f25a0af4e75e154f442e",
-  "notes": "Glisser-déposer rétabli :\n- Chaque étape accepte un fichier, même repliée une fois faite.\n- Lâché ailleurs dans la page, le fichier va à la bonne étape : PDF / AI → carte, Excel / CSV → données.\n",
-  "publishedAt": "2026-12-01T12:12:10.608Z"
+  "sha256": "ed20a89f1fbcdad21ee28ba73d0deb571077da46f9c1d7031428d4161b8510b1",
+  "notes": "Planches : nouvelle sortie « Une carte par fichier » (Fichier › modifier › Sortie) : chaque carte est générée seule, à sa taille finie, nommée avec le prénom et le nom, et toutes sont rangées dans un dossier.\n",
+  "publishedAt": "2026-12-02T14:10:42.728Z"
 }
