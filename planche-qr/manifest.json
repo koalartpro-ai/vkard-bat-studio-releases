@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "archive": "planche-qr-1.2.5.tar.gz",
+  "version": "1.2.6",
+  "archive": "planche-qr-1.2.6.tar.gz",
   "minShell": 1,
-  "sha256": "e17c862b14aba55cfaa2fb545bfbe47d7fbb80e34387acad3f96ad4531631463",
-  "notes": "Planches : bouton « Carte par carte » en haut, à côté de « Générer la planche » : chaque carte est générée seule, à sa taille finie, dans un dossier.\n",
-  "publishedAt": "2026-12-02T14:29:47.058Z"
+  "sha256": "3b8a317c8ebc28905b2079502af27f27f83a497879b27939cac432682c4ec5b2",
+  "notes": "Analyse de la carte : un nom centré sous / sur un autre élément (filet, « TAP TO CONNECT »…) est reconnu comme centré : les noms plus courts ou plus longs restent centrés.\n",
+  "publishedAt": "2026-12-03T15:03:49.038Z"
 }
