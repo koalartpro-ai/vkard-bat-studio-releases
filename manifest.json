@@ -1,9 +1,9 @@
 {
-  "version": "1.7.24",
-  "archive": "vkard-bat-studio-1.7.24.tar.gz",
-  "sha256": "641821ec162360224bc4d6713c72789223b7de7a3ede47e1e232a41d92b05ef7",
+  "version": "1.7.25",
+  "archive": "vkard-bat-studio-1.7.25.tar.gz",
+  "sha256": "673130dceaabc74b524a24439fcda4d3f5d6fc129c565376a45eb6f3b8155541",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- Planches : bouton « Carte par carte » en haut, à côté de « Générer la planche » : chaque carte est générée seule, à sa taille finie, dans un dossier.",
-  "publishedAt": "2026-12-02T14:29:29.661Z"
+  "notes": "- Planches : un nom centré sur un autre élément de la carte (filet, « TAP TO CONNECT »…) est reconnu comme centré : les noms plus courts ou plus longs restent centrés.",
+  "publishedAt": "2026-12-03T15:06:55.198Z"
 }
