@@ -1,9 +1,9 @@
 {
-  "version": "1.7.25",
-  "archive": "vkard-bat-studio-1.7.25.tar.gz",
-  "sha256": "673130dceaabc74b524a24439fcda4d3f5d6fc129c565376a45eb6f3b8155541",
+  "version": "1.7.26",
+  "archive": "vkard-bat-studio-1.7.26.tar.gz",
+  "sha256": "df1a477f651442fe2e2fa670ae220caa2c8d8e6c8fdc671192c9e53a86de4533",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- Planches : un nom centré sur un autre élément de la carte (filet, « TAP TO CONNECT »…) est reconnu comme centré : les noms plus courts ou plus longs restent centrés.",
-  "publishedAt": "2026-12-03T15:06:55.198Z"
+  "notes": "- Nouvel onglet « Publipostage » : coller une liste (Excel, Word, texte), triée par nom ou par société / ville puis nom, et enregistrer le PDF des étiquettes prêt à imprimer (planche 65 étiquettes 38,1 × 21,2 mm du modèle Word, et autres formats A4), sans passer par la fusion Word.",
+  "publishedAt": "2026-12-04T10:32:42.809Z"
 }
