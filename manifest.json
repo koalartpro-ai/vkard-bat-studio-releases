@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "archive": "vkard-bat-studio-1.8.1.tar.gz",
-  "sha256": "ddab924b658827ccd0819b167e11b7248194e99502fe6b7e5b9b267964278452",
+  "version": "1.8.2",
+  "archive": "vkard-bat-studio-1.8.2.tar.gz",
+  "sha256": "e6d7b42cf7af1709b453557d68153f32d37bb4d992c0c8ddf639116faccec661",
   "minShell": 1,
   "depsKey": "sharp@0.35.6|pdfjs-dist@4.10.38",
-  "notes": "- Publipostage : le PDF des étiquettes s'imprime désormais en « Taille réelle » par défaut (au lieu de « Ajuster à la page », qui décalait le texte vers le bas sur les étiquettes du haut).\n- Publipostage : le bouton « Ouvrir pour imprimer » ouvre directement le PDF dans votre lecteur habituel.",
-  "publishedAt": "2026-12-04T14:20:45.421Z"
+  "notes": "- Nouveau menu « Administration » (icône engrenage en haut à droite) : Templates, Matières et Réglages, accessibles depuis tous les onglets.\n- Studio : Ctrl + O pour importer un fichier, Ctrl + E pour télécharger le PDF (en plus de Ctrl + S, Ctrl + P et Ctrl + Entrée).\n- Aide > À propos : version, moteur, Ghostscript, dossier des données, et bouton « Copier les infos pour le support ».\n- Aide > Revenir à la version installée : si une mise à jour pose problème, retour en un clic à la version de l'installateur.",
+  "publishedAt": "2026-12-04T15:00:34.036Z"
 }
