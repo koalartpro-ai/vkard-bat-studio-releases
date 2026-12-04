@@ -1,9 +1,9 @@
 {
-  "version": "1.7.28",
-  "archive": "vkard-bat-studio-1.7.28.tar.gz",
-  "sha256": "ea550b843c55ee67e2f0fdf9c8de6b8366f5a3288f71ebe9a888e91da2c993b7",
+  "version": "1.8.0",
+  "archive": "vkard-bat-studio-1.8.0.tar.gz",
+  "sha256": "877190575f95579093f0cba146e049a02df6a2eb8e9a35ef8e710cb9117187c6",
   "minShell": 1,
-  "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- La fenêtre se rouvre à la taille et à la position où vous l'aviez laissée.\n- Le journal de l'application (menu Aide) contient aussi les erreurs du moteur, pour faciliter le dépannage ; il ne grossit plus sans limite.\n- Mises à jour plus fiables : une connexion qui ne répond pas ne bloque plus les vérifications suivantes.",
-  "publishedAt": "2026-12-04T13:07:38.346Z"
+  "depsKey": "sharp@0.35.6|pdfjs-dist@4.10.38",
+  "notes": "- Version 1.8.0 (nouvel installateur, à installer par-dessus la version actuelle : dossiers et réglages conservés).\n- L'application reste fluide pendant les imports et les traitements lourds : le moteur travaille à part, et il est relancé automatiquement s'il s'arrête.\n- Les réglages du Publipostage (décalage d'impression, taille du texte…) et le dernier métal choisi sont désormais conservés d'un lancement à l'autre.\n- L'installation ne ferme plus l'application de force : elle vous laisse enregistrer votre travail.\n- Mises à jour de sécurité (Electron, traitement d'images, composants internes).",
+  "publishedAt": "2026-12-04T13:34:59.603Z"
 }
