@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "archive": "vkard-bat-studio-1.8.0.tar.gz",
-  "sha256": "877190575f95579093f0cba146e049a02df6a2eb8e9a35ef8e710cb9117187c6",
+  "version": "1.8.1",
+  "archive": "vkard-bat-studio-1.8.1.tar.gz",
+  "sha256": "ddab924b658827ccd0819b167e11b7248194e99502fe6b7e5b9b267964278452",
   "minShell": 1,
   "depsKey": "sharp@0.35.6|pdfjs-dist@4.10.38",
-  "notes": "- Version 1.8.0 (nouvel installateur, à installer par-dessus la version actuelle : dossiers et réglages conservés).\n- L'application reste fluide pendant les imports et les traitements lourds : le moteur travaille à part, et il est relancé automatiquement s'il s'arrête.\n- Les réglages du Publipostage (décalage d'impression, taille du texte…) et le dernier métal choisi sont désormais conservés d'un lancement à l'autre.\n- L'installation ne ferme plus l'application de force : elle vous laisse enregistrer votre travail.\n- Mises à jour de sécurité (Electron, traitement d'images, composants internes).",
-  "publishedAt": "2026-12-04T13:34:59.603Z"
+  "notes": "- Publipostage : le PDF des étiquettes s'imprime désormais en « Taille réelle » par défaut (au lieu de « Ajuster à la page », qui décalait le texte vers le bas sur les étiquettes du haut).\n- Publipostage : le bouton « Ouvrir pour imprimer » ouvre directement le PDF dans votre lecteur habituel.",
+  "publishedAt": "2026-12-04T14:20:45.421Z"
 }
