@@ -1,9 +1,9 @@
 {
-  "version": "1.7.27",
-  "archive": "vkard-bat-studio-1.7.27.tar.gz",
-  "sha256": "c83ebcdf0e1a17669e500e2b2ae67b9dae30d7fc956f70b4b8a26826ced17380",
+  "version": "1.7.28",
+  "archive": "vkard-bat-studio-1.7.28.tar.gz",
+  "sha256": "ea550b843c55ee67e2f0fdf9c8de6b8366f5a3288f71ebe9a888e91da2c993b7",
   "minShell": 1,
   "depsKey": "sharp@0.33.5|pdfjs-dist@4.10.38",
-  "notes": "- Publipostage : chaque ligne de l'étiquette peut être imprimée en noir ou en bleu VKARD (le bleu ciel du logo).",
-  "publishedAt": "2026-12-04T10:43:41.207Z"
+  "notes": "- La fenêtre se rouvre à la taille et à la position où vous l'aviez laissée.\n- Le journal de l'application (menu Aide) contient aussi les erreurs du moteur, pour faciliter le dépannage ; il ne grossit plus sans limite.\n- Mises à jour plus fiables : une connexion qui ne répond pas ne bloque plus les vérifications suivantes.",
+  "publishedAt": "2026-12-04T13:07:38.346Z"
 }
