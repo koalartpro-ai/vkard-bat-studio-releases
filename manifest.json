@@ -1,9 +1,9 @@
 {
-  "version": "1.8.3",
-  "archive": "vkard-bat-studio-1.8.3.tar.gz",
-  "sha256": "3776760129d0feea9247f2ef582812951b251efdf6d9618d7aaf3428a61b9310",
-  "minShell": 1,
+  "version": "1.8.4",
+  "archive": "vkard-bat-studio-1.8.4.tar.gz",
+  "sha256": "4214a44404341acd5c766adc3c585ab5dbc1ea2ae8e6069bc8bd226bf51e28ef",
+  "minShell": 3,
   "depsKey": "sharp@0.35.6|pdfjs-dist@4.10.38",
-  "notes": "- Sauvegarde automatique, une fois par jour, des réglages, templates, matières et modèles de planche (les 20 dernières sont gardées). Réglages > Sauvegardes : « Sauvegarder maintenant », liste des sauvegardes, « Restaurer » (l'état actuel est sauvegardé juste avant, on peut toujours revenir en arrière).\n- Plusieurs postes sur le même dossier de données : si un dossier BAT a été modifié sur un autre poste depuis que vous l'avez ouvert, l'application vous prévient avant d'enregistrer, au lieu d'écraser son travail sans rien dire. Vous choisissez d'enregistrer quand même (la version de l'autre poste reste dans l'historique) ou de ne rien enregistrer.",
-  "publishedAt": "2026-12-04T15:09:37.824Z"
+  "notes": "- Correctif important : en installant une mise à jour, le ménage des anciennes versions pouvait effacer une partie du moteur installé (« Cannot find package '@img/colour' », l'application ne démarrait plus). Le ménage retire désormais le lien vers le moteur avant de supprimer quoi que ce soit, et ne supprime plus rien s'il n'y arrive pas.\n- Nouvel installateur requis (une seule fois) : installez par-dessus la version actuelle, vos dossiers et réglages sont conservés. Il répare aussi les postes touchés.\n- Contient aussi la 1.8.3 : sauvegarde automatique des réglages, templates, matières et modèles de planche (Réglages > Sauvegardes) et avertissement quand un dossier a été modifié sur un autre poste.",
+  "publishedAt": "2026-12-04T15:31:13.531Z"
 }
