@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
-  "archive": "vkard-bat-studio-1.8.2.tar.gz",
-  "sha256": "e6d7b42cf7af1709b453557d68153f32d37bb4d992c0c8ddf639116faccec661",
+  "version": "1.8.3",
+  "archive": "vkard-bat-studio-1.8.3.tar.gz",
+  "sha256": "3776760129d0feea9247f2ef582812951b251efdf6d9618d7aaf3428a61b9310",
   "minShell": 1,
   "depsKey": "sharp@0.35.6|pdfjs-dist@4.10.38",
-  "notes": "- Nouveau menu « Administration » (icône engrenage en haut à droite) : Templates, Matières et Réglages, accessibles depuis tous les onglets.\n- Studio : Ctrl + O pour importer un fichier, Ctrl + E pour télécharger le PDF (en plus de Ctrl + S, Ctrl + P et Ctrl + Entrée).\n- Aide > À propos : version, moteur, Ghostscript, dossier des données, et bouton « Copier les infos pour le support ».\n- Aide > Revenir à la version installée : si une mise à jour pose problème, retour en un clic à la version de l'installateur.",
-  "publishedAt": "2026-12-04T15:00:34.036Z"
+  "notes": "- Sauvegarde automatique, une fois par jour, des réglages, templates, matières et modèles de planche (les 20 dernières sont gardées). Réglages > Sauvegardes : « Sauvegarder maintenant », liste des sauvegardes, « Restaurer » (l'état actuel est sauvegardé juste avant, on peut toujours revenir en arrière).\n- Plusieurs postes sur le même dossier de données : si un dossier BAT a été modifié sur un autre poste depuis que vous l'avez ouvert, l'application vous prévient avant d'enregistrer, au lieu d'écraser son travail sans rien dire. Vous choisissez d'enregistrer quand même (la version de l'autre poste reste dans l'historique) ou de ne rien enregistrer.",
+  "publishedAt": "2026-12-04T15:09:37.824Z"
 }
